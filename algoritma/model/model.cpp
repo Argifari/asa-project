@@ -37,22 +37,39 @@ void readMoveData(const string& sourceFile, vector<MoveData>& listMoves) {
     }
 
     file.close();
+    listMoves.clear();
 
     // Memasukkan data yang telah diparsing ke dalam vector 
-    for (const auto& item : jData) {
+    for (const auto& item : jData["moves"]) {
         MoveData move;
 
-        move.moveID = item.at("moveId").get<int>();
-        move.moveName = item.at("moveName").get<string>();
-        move.moveNotation = item.at("moveNotation").get<string>();
-        move.damage = item.at("damage").get<int>();
-        move.startupFrame = item.at("startupFrame").get<int>();
-        move.activeFrame = item.at("activeFrame").get<int>();
-        move.recoveryFrame = item.at("recoveryFrame").get<int>();
-        move.attackLevel = item.at("attackLevel").get<int>();
-        move.hitstun = item.at("hitstun").get<int>();
-        move.proration = item.at("proration").get<double>();
-        move.validCancel = item.at("validCancel").get<vector<int>>();
+        move.id               = item["id"];
+        move.name             = item["name"];
+        move.notation         = item["notation"];
+        move.category         = item["category"];
+        move.damage           = item["damage"];
+        move.startup          = item["startup"];
+        move.active           = item["active"];
+        move.recovery         = item["recovery"];
+        move.attackLevel      = item["attackLevel"];
+        move.hitstun          = item["hitstun"];
+        move.chHitstunBonus   = item["chHitstunBonus"];
+        move.initialProration = item["initialProration"];
+        move.forcedProration  = item["forcedProration"];
+        move.tensionCost      = item["tensionCost"];
+        move.tensionGain      = item["tensionGain"];
+        move.pushback         = item["pushback"];
+        move.wallDamage       = item["wallDamage"];
+
+        move.properties.causesHardKnockdown = item["properties"]["causesHardKnockdown"];
+        move.properties.causesWallSplat     = item["properties"]["causesWallSplat"];
+        move.properties.isAirborne          = item["properties"]["isAirborne"];
+
+        move.cancelRoutes.gatling     = item["cancelRoutes"]["gatling"].get<std::vector<int>>();
+        move.cancelRoutes.special     = item["cancelRoutes"]["special"].get<std::vector<int>>();
+        move.cancelRoutes.super       = item["cancelRoutes"]["super"].get<std::vector<int>>();
+        move.cancelRoutes.jumpCancel  = item["cancelRoutes"]["jumpCancel"];
+        move.cancelRoutes.romanCancel = item["cancelRoutes"]["romanCancel"];
 
         listMoves.push_back(move);
     }
