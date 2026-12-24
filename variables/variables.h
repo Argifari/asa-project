@@ -60,14 +60,14 @@ struct MoveData {
 
 // *@brief Penyimpanan setiap ruang status saat penjelajahan 
 struct State {
-    std::string current_move;
-    int enemy_hitstun_left;
-    double current_proration;
-    int total_damage;
-    int combo_count; // <-- Tambahkan ini untuk melacak hit keberapa
-
-    State(std::string m, int h, double p, int d, int c) 
-        : current_move(m), enemy_hitstun_left(h), current_proration(p), total_damage(d), combo_count(c) {}
+    uint8_t lastMoveId;
+    uint8_t hitstunLeft;
+    uint8_t comboCount;
+    uint8_t tension;          
+    uint16_t wallDamage;      
+    float currentProration;   
+    int totalDamage;
+    bool isCounterHit;
 };
 
 
