@@ -10,20 +10,52 @@ using namespace std;
 // *@brief Konstanta untuk mengurangi hitstun setiap hit
 const int DECAY_FACTOR = 1;
 
+struct MoveProperties {
+    bool causesHardKnockdown;
+    bool causesWallSplat;
+    bool isAirborne;
+};
+
+
+struct CancelRoutes {
+    std::vector<int> gatling;
+    std::vector<int> special;
+    std::vector<int> super;
+    bool jumpCancel;
+    bool romanCancel;
+
+    // Helper untuk mengambil semua ID gerakan yang valid di-cancel sekaligus
+    std::vector<int> getAllValidCancels() const {
+        std::vector<int> all;
+        all.insert(all.end(), gatling.begin(), gatling.end());
+        all.insert(all.end(), special.begin(), special.end());
+        all.insert(all.end(), super.begin(), super.end());
+        return all;
+    }
+};
+
 
 // *@brief Penyimpanan setiap nilai pada Node 
 struct MoveData {
-    int moveID;
-    string moveName;
-    string moveNotation;
+    int id;
+    std::string name;
+    std::string notation;
+    std::string category;
     int damage;
-    int startupFrame;
-    int activeFrame;
-    int recoveryFrame;
+    int startup;
+    int active;
+    int recovery;
     int attackLevel;
     int hitstun;
-    double proration;
-    vector<int> validCancel;
+    int chHitstunBonus;
+    float initialProration;
+    float forcedProration;
+    int tensionCost;
+    int tensionGain;
+    int pushback;
+    int wallDamage;
+    MoveProperties properties;
+    CancelRoutes cancelRoutes;
 };
 
 // *@brief Penyimpanan setiap ruang status saat penjelajahan 
