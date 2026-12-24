@@ -1,293 +1,765 @@
-[
-    {
-        "moveId": 1,
-        "moveName": "Close Slash",
-        "moveNotation" : "c.S",
+{
+    "character": "Sol Badguy",
+    "patch": "2026",
+    "moves": [
+      {
+        "id": 0,
+        "name": "Close Slash",
+        "notation": "c.S",
+        "category": "normal",
         "damage": 44,
-        "startupFrame": 7,
-        "activeFrame": 6,
-        "recoveryFrame": 10,
+        "startup": 7,
+        "active": 6,
+        "recovery": 10,
         "attackLevel": 4,
         "hitstun": 21,
-        "proration": 1.0,
-        "validCancel": [2,3,4,7,8,9,10,11,12,13,14,15,17,18,19,20,21]
-    },
-    {
-        "moveId": 2,
-        "moveName": "Standing High Slash",
-        "moveNotation" : "5H",
+        "chHitstunBonus": 12,
+        "initialProration": 1.0,
+        "forcedProration": 1.0,
+        "tensionCost": 0,
+        "tensionGain": 10,
+        "pushback": 15,
+        "wallDamage": 300,
+        "properties": {
+          "causesHardKnockdown": false,
+          "causesWallSplat": false,
+          "isAirborne": false
+        },
+        "cancelRoutes": {
+          "gatling": [
+            1,
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "special": [
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19
+          ],
+          "super": [
+            20
+          ],
+          "jumpCancel": true,
+          "romanCancel": true
+        }
+      },
+      {
+        "id": 1,
+        "name": "Standing High Slash",
+        "notation": "5H",
+        "category": "normal",
         "damage": 52,
-        "startupFrame": 11,
-        "activeFrame": 4,
-        "recoveryFrame": 20,
+        "startup": 11,
+        "active": 4,
+        "recovery": 20,
         "attackLevel": 4,
         "hitstun": 21,
-        "proration": 0.9,
-        "validCancel": [12,13,17,18,19,20,21]
-    },
-    {
-        "moveId": 3,
-        "moveName": "Crouch Slash",
-        "moveNotation" : "2S",
+        "chHitstunBonus": 12,
+        "initialProration": 0.9,
+        "forcedProration": 0.9,
+        "tensionCost": 0,
+        "tensionGain": 10,
+        "pushback": 15,
+        "wallDamage": 300,
+        "properties": {
+          "causesHardKnockdown": false,
+          "causesWallSplat": false,
+          "isAirborne": false
+        },
+        "cancelRoutes": {
+          "gatling": [],
+          "special": [
+            11,
+            12,
+            16,
+            17,
+            18,
+            19
+          ],
+          "super": [
+            20
+          ],
+          "jumpCancel": false,
+          "romanCancel": true
+        }
+      },
+      {
+        "id": 2,
+        "name": "Crouch Slash",
+        "notation": "2S",
+        "category": "normal",
         "damage": 34,
-        "startupFrame": 10,
-        "activeFrame": 6,
-        "recoveryFrame": 15,
+        "startup": 10,
+        "active": 6,
+        "recovery": 15,
         "attackLevel": 2,
         "hitstun": 14,
-        "proration": 0.9,
-        "validCancel": [2,7,12,13,14,15,17,18,19,20,21]
-    },
-    {
-        "moveId": 4,
-        "moveName": "Far Slash",
-        "moveNotation" : "f.S",
+        "chHitstunBonus": 6,
+        "initialProration": 0.9,
+        "forcedProration": 0.9,
+        "tensionCost": 0,
+        "tensionGain": 5,
+        "pushback": 10,
+        "wallDamage": 150,
+        "properties": {
+          "causesHardKnockdown": false,
+          "causesWallSplat": false,
+          "isAirborne": false
+        },
+        "cancelRoutes": {
+          "gatling": [
+            1,
+            6
+          ],
+          "special": [
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19
+          ],
+          "super": [
+            20
+          ],
+          "jumpCancel": false,
+          "romanCancel": true
+        }
+      },
+      {
+        "id": 3,
+        "name": "Far Slash",
+        "notation": "f.S",
+        "category": "normal",
         "damage": 29,
-        "startupFrame": 10,
-        "activeFrame": 2,
-        "recoveryFrame": 13,
+        "startup": 10,
+        "active": 2,
+        "recovery": 13,
         "attackLevel": 3,
         "hitstun": 17,
-        "proration": 0.9,
-        "validCancel": [2,12,13,14,15,17,18,20,21]
-    },
-    {
-        "moveId": 5,
-        "moveName": "Standing Kick",
-        "moveNotation" : "5K",
+        "chHitstunBonus": 8,
+        "initialProration": 0.9,
+        "forcedProration": 0.9,
+        "tensionCost": 0,
+        "tensionGain": 10,
+        "pushback": 15,
+        "wallDamage": 200,
+        "properties": {
+          "causesHardKnockdown": false,
+          "causesWallSplat": false,
+          "isAirborne": false
+        },
+        "cancelRoutes": {
+          "gatling": [
+            1
+          ],
+          "special": [
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            19
+          ],
+          "super": [
+            20
+          ],
+          "jumpCancel": false,
+          "romanCancel": true
+        }
+      },
+      {
+        "id": 4,
+        "name": "Standing Kick",
+        "notation": "5K",
+        "category": "normal",
         "damage": 14,
-        "startupFrame": 5,
-        "activeFrame": 1,
-        "recoveryFrame": 25,
+        "startup": 5,
+        "active": 1,
+        "recovery": 25,
         "attackLevel": 1,
         "hitstun": 12,
-        "proration": 0.8,
-        "validCancel": [8,9,10,11,12,13,14,15,17,18,19,20,21]
-
-    },
-    {
-        "moveId": 6,
-        "moveName": "Crouch Kick",
-        "moveNotation" : "2K",
+        "chHitstunBonus": 4,
+        "initialProration": 0.8,
+        "forcedProration": 0.8,
+        "tensionCost": 0,
+        "tensionGain": 5,
+        "pushback": 10,
+        "wallDamage": 150,
+        "properties": {
+          "causesHardKnockdown": false,
+          "causesWallSplat": false,
+          "isAirborne": false
+        },
+        "cancelRoutes": {
+          "gatling": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "special": [
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19
+          ],
+          "super": [
+            20
+          ],
+          "jumpCancel": true,
+          "romanCancel": true
+        }
+      },
+      {
+        "id": 5,
+        "name": "Crouch Kick",
+        "notation": "2K",
+        "category": "normal",
         "damage": 28,
-        "startupFrame": 6,
-        "activeFrame": 3,
-        "recoveryFrame": 11,
+        "startup": 6,
+        "active": 3,
+        "recovery": 11,
         "attackLevel": 1,
         "hitstun": 12,
-        "proration": 0.7,
-        "validCancel": [9,10,12,13,14,15,17,18,21]
-
-    },
-    {
-        "moveId": 7,
-        "moveName": "Crouch High Slash",
-        "moveNotation" : "2H",
+        "chHitstunBonus": 4,
+        "initialProration": 0.7,
+        "forcedProration": 0.7,
+        "tensionCost": 0,
+        "tensionGain": 5,
+        "pushback": 10,
+        "wallDamage": 150,
+        "properties": {
+          "causesHardKnockdown": false,
+          "causesWallSplat": false,
+          "isAirborne": false
+        },
+        "cancelRoutes": {
+          "gatling": [
+            8,
+            9
+          ],
+          "special": [
+            11,
+            12,
+            13,
+            14,
+            16,
+            17
+          ],
+          "super": [
+            20
+          ],
+          "jumpCancel": false,
+          "romanCancel": true
+        }
+      },
+      {
+        "id": 6,
+        "name": "Crouch High Slash",
+        "notation": "2H",
+        "category": "normal",
         "damage": 46,
-        "startupFrame": 11,
-        "activeFrame": 5,
-        "recoveryFrame": 31,
+        "startup": 11,
+        "active": 5,
+        "recovery": 31,
         "attackLevel": 4,
         "hitstun": 21,
-        "proration": 0.9,
-        "validCancel": [12,13,14,15,17,18,19,20,21]
-
-    },
-    {
-        "moveId": 8,
-        "moveName": "Forward Slash",
-        "moveNotation" : "6S",
+        "chHitstunBonus": 12,
+        "initialProration": 0.9,
+        "forcedProration": 0.9,
+        "tensionCost": 0,
+        "tensionGain": 10,
+        "pushback": 15,
+        "wallDamage": 300,
+        "properties": {
+          "causesHardKnockdown": false,
+          "causesWallSplat": false,
+          "isAirborne": false
+        },
+        "cancelRoutes": {
+          "gatling": [],
+          "special": [
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19
+          ],
+          "super": [
+            20
+          ],
+          "jumpCancel": false,
+          "romanCancel": true
+        }
+      },
+      {
+        "id": 7,
+        "name": "Forward Slash",
+        "notation": "6S",
+        "category": "normal",
         "damage": 45,
-        "startupFrame": 15,
-        "activeFrame": 6,
-        "recoveryFrame": 24,
+        "startup": 15,
+        "active": 6,
+        "recovery": 24,
         "attackLevel": 3,
         "hitstun": 17,
-        "proration": 0.9,
-        "validCancel": [12,13,17,18,19,20,21]
-
-    },
-    {
-        "moveId": 9,
-        "moveName": "Forward High Slash",
-        "moveNotation" : "6H",
+        "chHitstunBonus": 8,
+        "initialProration": 0.9,
+        "forcedProration": 0.9,
+        "tensionCost": 0,
+        "tensionGain": 10,
+        "pushback": 15,
+        "wallDamage": 200,
+        "properties": {
+          "causesHardKnockdown": false,
+          "causesWallSplat": false,
+          "isAirborne": false
+        },
+        "cancelRoutes": {
+          "gatling": [],
+          "special": [
+            11,
+            12,
+            16,
+            17,
+            18,
+            19
+          ],
+          "super": [
+            20
+          ],
+          "jumpCancel": false,
+          "romanCancel": true
+        }
+      },
+      {
+        "id": 8,
+        "name": "Forward High Slash",
+        "notation": "6H",
+        "category": "normal",
         "damage": 60,
-        "startupFrame": 9,
-        "activeFrame": 3,
-        "recoveryFrame": 43,
+        "startup": 9,
+        "active": 3,
+        "recovery": 43,
         "attackLevel": 4,
         "hitstun": 21,
-        "proration": 0.9,
-        "validCancel": []
-
-    },
-    {
-        "moveId": 10,
-        "moveName": "Crouch Dust",
-        "moveNotation" : "2D",
+        "chHitstunBonus": 12,
+        "initialProration": 0.9,
+        "forcedProration": 0.9,
+        "tensionCost": 0,
+        "tensionGain": 10,
+        "pushback": 15,
+        "wallDamage": 300,
+        "properties": {
+          "causesHardKnockdown": false,
+          "causesWallSplat": false,
+          "isAirborne": false
+        },
+        "cancelRoutes": {
+          "gatling": [],
+          "special": [],
+          "super": [],
+          "jumpCancel": false,
+          "romanCancel": true
+        }
+      },
+      {
+        "id": 9,
+        "name": "Crouch Dust",
+        "notation": "2D",
+        "category": "normal",
         "damage": 36,
-        "startupFrame": 10,
-        "activeFrame": 3,
-        "recoveryFrame": 18,
+        "startup": 10,
+        "active": 3,
+        "recovery": 18,
         "attackLevel": 3,
         "hitstun": 17,
-        "proration": 0.9,
-        "validCancel": []
-
-    },
-    {
-        "moveId": 11,
-        "moveName": "Standing Dust",
-        "moveNotation" : "5D",
+        "chHitstunBonus": 8,
+        "initialProration": 0.9,
+        "forcedProration": 0.9,
+        "tensionCost": 0,
+        "tensionGain": 10,
+        "pushback": 15,
+        "wallDamage": 200,
+        "properties": {
+          "causesHardKnockdown": true,
+          "causesWallSplat": false,
+          "isAirborne": false
+        },
+        "cancelRoutes": {
+          "gatling": [],
+          "special": [],
+          "super": [],
+          "jumpCancel": false,
+          "romanCancel": true
+        }
+      },
+      {
+        "id": 10,
+        "name": "Standing Dust",
+        "notation": "5D",
+        "category": "normal",
         "damage": 50,
-        "startupFrame": 20,
-        "activeFrame": 3,
-        "recoveryFrame": 26,
+        "startup": 20,
+        "active": 3,
+        "recovery": 26,
         "attackLevel": 2,
         "hitstun": 14,
-        "proration": 0.8,
-        "validCancel": []
-
-    },
-    {
-        "moveId": 12,
-        "moveName": "Gun Flame",
-        "moveNotation" : "236P",
+        "chHitstunBonus": 6,
+        "initialProration": 0.8,
+        "forcedProration": 0.8,
+        "tensionCost": 0,
+        "tensionGain": 5,
+        "pushback": 10,
+        "wallDamage": 150,
+        "properties": {
+          "causesHardKnockdown": false,
+          "causesWallSplat": false,
+          "isAirborne": false
+        },
+        "cancelRoutes": {
+          "gatling": [],
+          "special": [],
+          "super": [],
+          "jumpCancel": false,
+          "romanCancel": true
+        }
+      },
+      {
+        "id": 11,
+        "name": "Gun Flame",
+        "notation": "236P",
+        "category": "special",
         "damage": 40,
-        "startupFrame": 16,
-        "activeFrame": 6,
-        "recoveryFrame": 54,
+        "startup": 16,
+        "active": 6,
+        "recovery": 54,
         "attackLevel": 2,
         "hitstun": 14,
-        "proration": 0.8,
-        "validCancel": []
-
-    },
-    {
-        "moveId": 13,
-        "moveName": "Gun Flame Feint",
-        "moveNotation" : "214P",
+        "chHitstunBonus": 6,
+        "initialProration": 0.8,
+        "forcedProration": 0.8,
+        "tensionCost": 0,
+        "tensionGain": 5,
+        "pushback": 10,
+        "wallDamage": 150,
+        "properties": {
+          "causesHardKnockdown": false,
+          "causesWallSplat": false,
+          "isAirborne": false
+        },
+        "cancelRoutes": {
+          "gatling": [],
+          "special": [],
+          "super": [],
+          "jumpCancel": false,
+          "romanCancel": true
+        }
+      },
+      {
+        "id": 12,
+        "name": "Gun Flame Feint",
+        "notation": "214P",
+        "category": "special",
         "damage": 0,
-        "startupFrame": 0,
-        "activeFrame": 0,
-        "recoveryFrame": 25,
+        "startup": 0,
+        "active": 0,
+        "recovery": 25,
         "attackLevel": 0,
         "hitstun": 0,
-        "proration": 0.0,
-        "validCancel": []
-
-    },
-    {
-        "moveId": 14,
-        "moveName": "S Volcanic Viper",
-        "moveNotation" : "623S",
+        "chHitstunBonus": 0,
+        "initialProration": 0.0,
+        "forcedProration": 0.0,
+        "tensionCost": 0,
+        "tensionGain": 0,
+        "pushback": 0,
+        "wallDamage": 0,
+        "properties": {
+          "causesHardKnockdown": false,
+          "causesWallSplat": false,
+          "isAirborne": false
+        },
+        "cancelRoutes": {
+          "gatling": [],
+          "special": [],
+          "super": [],
+          "jumpCancel": false,
+          "romanCancel": false
+        }
+      },
+      {
+        "id": 13,
+        "name": "S Volcanic Viper",
+        "notation": "623S",
+        "category": "special",
         "damage": 40,
-        "startupFrame": 9,
-        "activeFrame": 14,
-        "recoveryFrame": 40,
+        "startup": 9,
+        "active": 14,
+        "recovery": 40,
         "attackLevel": 2,
         "hitstun": 14,
-        "proration": 0.6,
-        "validCancel": []
-
-    },
-    {
-        "moveId": 15,
-        "moveName": "H Volcanic Viper",
-        "moveNotation" : "623H",
+        "chHitstunBonus": 6,
+        "initialProration": 0.6,
+        "forcedProration": 0.6,
+        "tensionCost": 0,
+        "tensionGain": 5,
+        "pushback": 10,
+        "wallDamage": 150,
+        "properties": {
+          "causesHardKnockdown": false,
+          "causesWallSplat": false,
+          "isAirborne": true
+        },
+        "cancelRoutes": {
+          "gatling": [],
+          "special": [],
+          "super": [],
+          "jumpCancel": false,
+          "romanCancel": true
+        }
+      },
+      {
+        "id": 14,
+        "name": "H Volcanic Viper",
+        "notation": "623H",
+        "category": "special",
         "damage": 50,
-        "startupFrame": 14,
-        "activeFrame": 5,
-        "recoveryFrame": 29,
+        "startup": 14,
+        "active": 5,
+        "recovery": 29,
         "attackLevel": 2,
         "hitstun": 14,
-        "proration": 0.8,
-        "validCancel": [16]
-
-    },
-    {
-        "moveId": 16,
-        "moveName": "Side Winder Ignited",
-        "moveNotation" : "623H-6H",
+        "chHitstunBonus": 6,
+        "initialProration": 0.8,
+        "forcedProration": 0.8,
+        "tensionCost": 0,
+        "tensionGain": 5,
+        "pushback": 10,
+        "wallDamage": 150,
+        "properties": {
+          "causesHardKnockdown": false,
+          "causesWallSplat": false,
+          "isAirborne": true
+        },
+        "cancelRoutes": {
+          "gatling": [],
+          "special": [
+            15
+          ],
+          "super": [],
+          "jumpCancel": false,
+          "romanCancel": true
+        }
+      },
+      {
+        "id": 15,
+        "name": "Side Winder Ignited",
+        "notation": "623H-6H",
+        "category": "special",
         "damage": 90,
-        "startupFrame": 12,
-        "activeFrame": 0,
-        "recoveryFrame": 0,
+        "startup": 12,
+        "active": 0,
+        "recovery": 0,
         "attackLevel": 0,
         "hitstun": 0,
-        "proration": 0.0,
-        "validCancel": []
-
-    },
-    {
-        "moveId": 17,
-        "moveName": "Bandit Revolver",
-        "moveNotation" : "236KK",
+        "chHitstunBonus": 0,
+        "initialProration": 0.0,
+        "forcedProration": 0.0,
+        "tensionCost": 0,
+        "tensionGain": 5,
+        "pushback": 10,
+        "wallDamage": 150,
+        "properties": {
+          "causesHardKnockdown": false,
+          "causesWallSplat": false,
+          "isAirborne": true
+        },
+        "cancelRoutes": {
+          "gatling": [],
+          "special": [],
+          "super": [],
+          "jumpCancel": false,
+          "romanCancel": true
+        }
+      },
+      {
+        "id": 16,
+        "name": "Bandit Revolver",
+        "notation": "236KK",
+        "category": "special",
         "damage": 45,
-        "startupFrame": 12,
-        "activeFrame": 8,
-        "recoveryFrame": 24,
+        "startup": 12,
+        "active": 8,
+        "recovery": 24,
         "attackLevel": 2,
         "hitstun": 14,
-        "proration": 0.8,
-        "validCancel": []
-
-    },
-    {
-        "moveId": 18,
-        "moveName": "Bandit Bringer",
-        "moveNotation" : "214K",
+        "chHitstunBonus": 6,
+        "initialProration": 0.8,
+        "forcedProration": 0.8,
+        "tensionCost": 0,
+        "tensionGain": 5,
+        "pushback": 10,
+        "wallDamage": 150,
+        "properties": {
+          "causesHardKnockdown": false,
+          "causesWallSplat": false,
+          "isAirborne": true
+        },
+        "cancelRoutes": {
+          "gatling": [],
+          "special": [],
+          "super": [],
+          "jumpCancel": false,
+          "romanCancel": true
+        }
+      },
+      {
+        "id": 17,
+        "name": "Bandit Bringer",
+        "notation": "214K",
+        "category": "special",
         "damage": 60,
-        "startupFrame": 30,
-        "activeFrame": 7,
-        "recoveryFrame": 16,
+        "startup": 30,
+        "active": 7,
+        "recovery": 16,
         "attackLevel": 4,
         "hitstun": 21,
-        "proration": 0.8,
-        "validCancel": []
-
-    },
-    {
-        "moveId": 19,
-        "moveName": "Night Raid Vortex",
-        "moveNotation" : "214S",
+        "chHitstunBonus": 12,
+        "initialProration": 0.8,
+        "forcedProration": 0.8,
+        "tensionCost": 0,
+        "tensionGain": 10,
+        "pushback": 15,
+        "wallDamage": 300,
+        "properties": {
+          "causesHardKnockdown": false,
+          "causesWallSplat": false,
+          "isAirborne": true
+        },
+        "cancelRoutes": {
+          "gatling": [],
+          "special": [],
+          "super": [],
+          "jumpCancel": false,
+          "romanCancel": true
+        }
+      },
+      {
+        "id": 18,
+        "name": "Night Raid Vortex",
+        "notation": "214S",
+        "category": "special",
         "damage": 40,
-        "startupFrame": 15,
-        "activeFrame": 2,
-        "recoveryFrame": 32,
+        "startup": 15,
+        "active": 2,
+        "recovery": 32,
         "attackLevel": 3,
         "hitstun": 17,
-        "proration": 0.8,
-        "validCancel": [5,6]
-             
-    },
-    {
-        "moveId": 20,
-        "moveName": "Fafnir",
-        "moveNotation" : "41236H",
+        "chHitstunBonus": 8,
+        "initialProration": 0.8,
+        "forcedProration": 0.8,
+        "tensionCost": 0,
+        "tensionGain": 10,
+        "pushback": 15,
+        "wallDamage": 200,
+        "properties": {
+          "causesHardKnockdown": false,
+          "causesWallSplat": false,
+          "isAirborne": false
+        },
+        "cancelRoutes": {
+          "gatling": [
+            4,
+            5
+          ],
+          "special": [],
+          "super": [],
+          "jumpCancel": false,
+          "romanCancel": true
+        }
+      },
+      {
+        "id": 19,
+        "name": "Fafnir",
+        "notation": "41236H",
+        "category": "special",
         "damage": 60,
-        "startupFrame": 20,
-        "activeFrame": 4,
-        "recoveryFrame": 18,
+        "startup": 20,
+        "active": 4,
+        "recovery": 18,
         "attackLevel": 4,
         "hitstun": 21,
-        "proration": 0.8,
-        "validCancel": []
-    },
-    {
-        "moveId": 21,
-        "moveName": "Tyrant Rave",
-        "moveNotation" : "632146H",
+        "chHitstunBonus": 12,
+        "initialProration": 0.8,
+        "forcedProration": 0.8,
+        "tensionCost": 0,
+        "tensionGain": 10,
+        "pushback": 15,
+        "wallDamage": 300,
+        "properties": {
+          "causesHardKnockdown": false,
+          "causesWallSplat": false,
+          "isAirborne": false
+        },
+        "cancelRoutes": {
+          "gatling": [],
+          "special": [],
+          "super": [],
+          "jumpCancel": false,
+          "romanCancel": true
+        }
+      },
+      {
+        "id": 20,
+        "name": "Tyrant Rave",
+        "notation": "632146H",
+        "category": "super",
         "damage": 120,
-        "startupFrame": 9,
-        "activeFrame": 20,
-        "recoveryFrame": 41,
+        "startup": 9,
+        "active": 20,
+        "recovery": 41,
         "attackLevel": 4,
         "hitstun": 21,
-        "proration": 1.0,
-        "validCancel": []
-        
-    }
-
-
-]
+        "chHitstunBonus": 12,
+        "initialProration": 1.0,
+        "forcedProration": 1.0,
+        "tensionCost": 50,
+        "tensionGain": 0,
+        "pushback": 25,
+        "wallDamage": 500,
+        "properties": {
+          "causesHardKnockdown": true,
+          "causesWallSplat": false,
+          "isAirborne": false
+        },
+        "cancelRoutes": {
+          "gatling": [],
+          "special": [],
+          "super": [],
+          "jumpCancel": false,
+          "romanCancel": true
+        }
+      }
+    ]
+  }
